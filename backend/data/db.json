@@ -1,0 +1,168 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Arjun Sharma",
+      "email": "student@demo.com",
+      "password": "student123",
+      "role": "student",
+      "college": "IEM Kolkata",
+      "skills": [
+        "Programming",
+        "Web Development",
+        "Communication",
+        "Problem Solving"
+      ],
+      "skillScores": {
+        "Programming": 70,
+        "Data Structures": 55,
+        "Web Development": 68,
+        "Communication": 80,
+        "Problem Solving": 75
+      },
+      "certifications": [
+        "C Programming Fundamentals"
+      ],
+      "projects": [
+        "Campus Event Manager"
+      ]
+    },
+    {
+      "id": "u2",
+      "name": "Priya Mehta",
+      "email": "industry@demo.com",
+      "password": "industry123",
+      "role": "industry",
+      "company": "TechNova Labs"
+    },
+    {
+      "id": "u3",
+      "name": "Dr. Ananya Sen",
+      "email": "faculty@demo.com",
+      "password": "faculty123",
+      "role": "faculty",
+      "college": "IEM Kolkata"
+    },
+    {
+      "id": "u4",
+      "name": "Placement Admin",
+      "email": "admin@demo.com",
+      "password": "admin123",
+      "role": "admin",
+      "college": "IEM Kolkata"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "o1",
+      "type": "Internship",
+      "title": "Frontend Developer Intern",
+      "company": "TechNova Labs",
+      "location": "Kolkata / Hybrid",
+      "mode": "Hybrid",
+      "stipend": "₹12,000/month",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React"
+      ],
+      "description": "Build responsive interfaces and reusable React components.",
+      "posted": "2 days ago",
+      "applications": 12
+    },
+    {
+      "id": "o2",
+      "type": "Internship",
+      "title": "Data Analytics Intern",
+      "company": "DataSphere",
+      "location": "Remote",
+      "mode": "Remote",
+      "stipend": "₹10,000/month",
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Problem Solving"
+      ],
+      "description": "Work on dashboards, cleaning datasets and business insights.",
+      "posted": "4 days ago",
+      "applications": 18
+    },
+    {
+      "id": "o3",
+      "type": "Job",
+      "title": "Junior Software Engineer",
+      "company": "CloudPeak Systems",
+      "location": "Bengaluru",
+      "mode": "On-site",
+      "stipend": "₹6–8 LPA",
+      "skills": [
+        "C++",
+        "DSA",
+        "Git",
+        "Problem Solving"
+      ],
+      "description": "Entry-level engineering role for students with strong fundamentals.",
+      "posted": "1 week ago",
+      "applications": 31
+    },
+    {
+      "id": "o4",
+      "type": "Workshop",
+      "title": "Industry React Bootcamp",
+      "company": "DevBridge",
+      "location": "Online",
+      "mode": "Remote",
+      "stipend": "Free",
+      "skills": [
+        "React",
+        "JavaScript",
+        "Git"
+      ],
+      "description": "Five-day hands-on workshop with an industry mentor.",
+      "posted": "Today",
+      "applications": 44
+    },
+    {
+      "id": "o5",
+      "type": "Faculty FDP",
+      "title": "AI in Industry: Faculty Development Program",
+      "company": "InnovateAI",
+      "location": "Online",
+      "mode": "Remote",
+      "stipend": "Certificate",
+      "skills": [
+        "AI",
+        "Machine Learning",
+        "Research"
+      ],
+      "description": "Faculty-oriented programme focused on current industrial AI practices.",
+      "posted": "3 days ago",
+      "applications": 9
+    }
+  ],
+  "applications": [
+    {
+      "id": "a1",
+      "userId": "u1",
+      "opportunityId": "o1",
+      "status": "Shortlisted",
+      "appliedOn": "2026-08-24"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "assess-1787757992705",
+      "userId": "u1",
+      "scores": {
+        "Programming": 70,
+        "Data Structures": 55,
+        "Web Development": 68,
+        "Communication": 80,
+        "Problem Solving": 75
+      },
+      "createdAt": "2026-08-26T15:26:32.705Z"
+    }
+  ]
+}
